@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Dark Society | Loja Oficial</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif}
+body{background:radial-gradient(circle at top,#0b0b16,#000);color:#fff}
+header{text-align:center;padding:60px 20px;background:linear-gradient(180deg,#000,#0e0e22)}
+header h1{font-size:3rem;letter-spacing:4px;text-shadow:0 0 15px #7a00ff}
+header p{margin-top:15px;color:#aaa}
+section{max-width:1200px;margin:auto;padding:60px 20px}
+h2{text-align:center;margin-bottom:40px;font-size:2.2rem;text-shadow:0 0 10px #7a00ff}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:25px}
+.card{background:#0f0f1f;border-radius:18px;padding:30px;text-align:center;box-shadow:0 0 25px rgba(122,0,255,.3);transition:.3s}
+.card:hover{transform:translateY(-8px);box-shadow:0 0 40px rgba(122,0,255,.7)}
+.card h3{margin-bottom:10px}
+.price{color:#00ffd5;font-size:1.3rem;font-weight:bold}
+.pix{background:#0f0f1f;padding:35px;border-radius:22px;text-align:center;box-shadow:0 0 30px rgba(0,255,200,.3)}
+.pix-key{margin:20px 0;padding:15px;background:#000;border-radius:12px;word-break:break-all;color:#00ffd5;font-weight:bold}
+button{padding:14px 30px;border:none;border-radius:30px;cursor:pointer;background:linear-gradient(90deg,#7a00ff,#00ffd5);color:#000;font-size:1rem;font-weight:bold}
+.discord{text-align:center}
+.discord a{display:inline-block;margin-top:20px;padding:16px 40px;background:#5865F2;color:#fff;text-decoration:none;border-radius:40px;font-size:1.2rem;box-shadow:0 0 25px rgba(88,101,242,.7)}
+footer{background:#000;text-align:center;padding:30px;color:#666;font-size:.9rem}
+</style>
+</head>
+<body>
+<header>
+<h1>DARK SOCIETY</h1>
+<p>Loja Gamer • Produtos Digitais • Atendimento via Discord</p>
+</header>
+
+<section>
+<h2>🛒 Produtos</h2>
+<div class="products">
+<div class="card"><h3>Avocado</h3><div class="price">R$ 25,00</div></div>
+<div class="card"><h3>Comando</h3><div class="price">R$ 25,00</div></div>
+<div class="card"><h3>Hallow Tree</h3><div class="price">R$ 25,00</div></div>
+<div class="card"><h3>Glacial Lily</h3><div class="price">R$ 25,00</div></div>
+</div>
+</section>
+
+<section>
+<h2>💳 Pagamento via PIX</h2>
+<div class="pix">
+<p>Copie a chave PIX abaixo</p>
+<div class="pix-key" id="pix">8bf30506-2cf3-4eab-b319-53da23dab077</div>
+<button onclick="copiarPix()">Copiar chave PIX</button>
+</div>
+</section>
+
+<section class="discord">
+<h2>💬 Atendimento no Discord</h2>
+<p>Entre no servidor para comprar ou tirar dúvidas</p>
+<a href="https://discord.gg/cGj6cBTsP6" target="_blank">Entrar no Discord</a>
+</section>
+
+<footer>© 2026 Dark Society • Produtos Digitais</footer>
+
+<script>
+function copiarPix(){
+const chave=document.getElementById("pix").innerText;
+navigator.clipboard.writeText(chave);
+alert("Chave PIX copiada!");
+}
+</script>
+</body>
+</html>
